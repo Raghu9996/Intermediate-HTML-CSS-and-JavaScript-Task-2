@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Web Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>My Interactive Website</h1>
+        <nav>
+            <ul class="nav-flex">
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#todo">To-Do List</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="grid-container">
+        <section id="contact" class="grid-item">
+            <h2>Contact Form</h2>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <span class="error-message" id="nameError"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                    <span class="error-message" id="messageError"></span>
+                </div>
+                
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </section>
+
+        <section id="todo" class="grid-item">
+            <h2>To-Do List</h2>
+            <div class="todo-container">
+                <div class="todo-input">
+                    <input type="text" id="todoInput" placeholder="Add a new task...">
+                    <button id="addTodoBtn">Add</button>
+                </div>
+                <ul id="todoList"></ul>
+            </div>
+        </section>
+
+        <section id="about" class="grid-item">
+            <h2>About This Project</h2>
+            <p>This project demonstrates:</p>
+            <ul>
+                <li>HTML form creation</li>
+                <li>CSS styling with Flexbox and Grid</li>
+                <li>JavaScript form validation</li>
+                <li>DOM manipulation for a dynamic to-do list</li>
+                <li>Responsive design principles</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Interactive Web Project</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
